@@ -205,7 +205,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Dafa Hentra**
 - GitHub: [@dafaHentra](https://github.com/dafahentra)
-- Email: [dapahentra@gmail.com](mailto:dapahentra@gmail.com)
+- Email: [dafahentra@gmail.com](mailto:dafahentra@gmail.com)
 
 ## 🙏 Acknowledgments
 
